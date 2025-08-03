@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown on the browser tab -->
+    <title>Yahya Search</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header section (top right corner links) -->
+    <div class="header">
+        <div class="header-right">
+            <!-- Gmail and Images links -->
+            <a href="#">Gmail</a>
+            <a href="#">Images</a>
+
+            <!-- First icon (calendar or similar app icon) -->
+            <span class="header-icon" aria-label="Calendar">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24" fill="none" stroke="#e8eaed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2v6M18 2v6M4 10h16M4 10v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10"/>
+                    <path d="M9 16h6"/>
+                </svg>
+            </span>
+
+            <!-- Second icon (Google apps grid) -->
+            <span class="header-icon" aria-label="Apps">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24" fill="#e8eaed">
+                    <circle cx="5" cy="5" r="2.5"/>
+                    <circle cx="12" cy="5" r="2.5"/>
+                    <circle cx="19" cy="5" r="2.5"/>
+                    <circle cx="5" cy="12" r="2.5"/>
+                    <circle cx="12" cy="12" r="2.5"/>
+                    <circle cx="19" cy="12" r="2.5"/>
+                    <circle cx="5" cy="19" r="2.5"/>
+                    <circle cx="12" cy="19" r="2.5"/>
+                    <circle cx="19" cy="19" r="2.5"/>
+                </svg>
+            </span>
+
+            <!-- Profile image -->
+            <img src="https://www.gstatic.com/images/branding/product/1x/avatar_square_blue_512dp.png" alt="Profile">
+        </div>
+    </div>
+
+    <!-- Main section with logo, search bar and buttons -->
+    <div class="main">
+        <!-- Custom Yahya logo -->
+        <div class="logo">
+            <span class="yahya-logo">
+                <span>Y</span><span>a</span><span>h</span><span>y</span><span>a</span>
+            </span>
+        </div>
+
+        <!-- Search box form that redirects to Google -->
+        <form class="search-box" action="https://www.google.com/search" method="GET">
+            <!-- Search input box -->
+            <input type="text" name="q" autocomplete="off" autofocus>
+            <!-- Hidden submit button (used for accessibility) -->
+            <button type="submit" style="display:none;">Search</button>
+        </form>
+
+        <!-- Buttons below the search bar -->
+        <div class="search-buttons">
+            <!-- Google Search button triggers form submit -->
+            <button type="button" onclick="document.querySelector('.search-box').submit(); return false;">Google Search</button>
+            <!-- I'm Feeling Lucky button redirects to Google Doodles -->
+            <button type="button" onclick="window.location.href='https://www.google.com/doodles'; return false;">I'm Feeling Lucky</button>
+        </div>
+    </div>
+
+    <!-- Footer section with links -->
+    <div class="footer">
+        <div>
+            <a href="#">Advertising</a>
+            <a href="#">Business</a>
+            <a href="#">About</a>
+        </div>
+        <div>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Settings</a>
+        </div>
+    </div>
+
+</body>
+</html>
